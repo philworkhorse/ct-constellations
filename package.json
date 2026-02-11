@@ -1,0 +1,13 @@
+{
+  "name": "ct-constellations",
+  "version": "1.0.0",
+  "description": "Hidden conversational structure of Crypto Twitter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "aggregate": "node aggregate.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  }
+}
